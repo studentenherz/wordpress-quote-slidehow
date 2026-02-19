@@ -1,0 +1,105 @@
+# Spanish translation for Quote Slideshow
+# Copyright (C) 2024 Quote Slideshow
+# This file is distributed under the GPL2 license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Quote Slideshow 1.1.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Last-Translator: Your Name <your@email.com>\n"
+"Language-Team: Spanish <es@li.org>\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+msgid "Quote Slideshow"
+msgstr "Presentación de Citas"
+
+#. Description of the plugin
+msgid "Display text quotes in a beautiful slideshow using a shortcode."
+msgstr "Muestra citas de texto en una presentación elegante usando un shortcode."
+
+#: quote-slideshow.php
+msgid "Quotes"
+msgstr "Citas"
+
+#: quote-slideshow.php
+msgid "Quote"
+msgstr "Cita"
+
+#: quote-slideshow.php
+msgid "Add New Quote"
+msgstr "Añadir nueva cita"
+
+#: quote-slideshow.php
+msgid "Edit Quote"
+msgstr "Editar cita"
+
+#: quote-slideshow.php
+msgid "New Quote"
+msgstr "Nueva cita"
+
+#: quote-slideshow.php
+msgid "View Quote"
+msgstr "Ver cita"
+
+#: quote-slideshow.php
+msgid "Search Quotes"
+msgstr "Buscar citas"
+
+#: quote-slideshow.php
+msgid "No quotes found."
+msgstr "No se encontraron citas."
+
+#: quote-slideshow.php
+msgid "Quote Details"
+msgstr "Detalles de la cita"
+
+#: quote-slideshow.php
+msgid "Attribution"
+msgstr "Atribución"
+
+#: quote-slideshow.php
+msgid "(person or source)"
+msgstr "(persona o fuente)"
+
+#: quote-slideshow.php
+msgid "e.g. Albert Einstein"
+msgstr "p. ej. Albert Einstein"
+
+#: quote-slideshow.php
+msgid "Tag / Group"
+msgstr "Etiqueta / Grupo"
+
+#: quote-slideshow.php
+msgid "(optional — used to filter with the shortcode)"
+msgstr "(opcional — se usa para filtrar con el shortcode)"
+
+#: quote-slideshow.php
+msgid "e.g. motivation"
+msgstr "p. ej. motivación"
+
+#: quote-slideshow.php
+msgid "Slideshow controls"
+msgstr "Controles de la presentación"
+
+#: quote-slideshow.php
+msgid "Slides"
+msgstr "Diapositivas"
+
+#: quote-slideshow.php
+msgid "Previous quote"
+msgstr "Cita anterior"
+
+#: quote-slideshow.php
+msgid "Next quote"
+msgstr "Cita siguiente"
+
+#: quote-slideshow.php
+#. translators: %d is the slide number
+msgid "Slide %d"
+msgstr "Diapositiva %d"

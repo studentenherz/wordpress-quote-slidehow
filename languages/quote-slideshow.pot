@@ -1,0 +1,103 @@
+# Copyright (C) 2024 Quote Slideshow
+# This file is distributed under the GPL2 license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Quote Slideshow 1.1.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Plugin Name of the plugin
+msgid "Quote Slideshow"
+msgstr ""
+
+#. Description of the plugin
+msgid "Display text quotes in a beautiful slideshow using a shortcode."
+msgstr ""
+
+#: quote-slideshow.php
+msgid "Quotes"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "Quote"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "Add New Quote"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "Edit Quote"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "New Quote"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "View Quote"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "Search Quotes"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "No quotes found."
+msgstr ""
+
+#: quote-slideshow.php
+msgid "Quote Details"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "Attribution"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "(person or source)"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "e.g. Albert Einstein"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "Tag / Group"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "(optional — used to filter with the shortcode)"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "e.g. motivation"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "Slideshow controls"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "Slides"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "Previous quote"
+msgstr ""
+
+#: quote-slideshow.php
+msgid "Next quote"
+msgstr ""
+
+#: quote-slideshow.php
+#. translators: %d is the slide number
+msgid "Slide %d"
+msgstr ""
